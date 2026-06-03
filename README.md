@@ -1,0 +1,3 @@
+# Stocksauer. Stinkwütend.
+
+Man hätte es sich ja denken können: All das Gerede über Gott, über Güte und Gnade, über Vergebung und Nachfolge und am Ende ist es doch nur das Gleiche wie überall sonst. Am Ende bist du das Opfer! Ein stinkwütender "Rant" über Gott und die Welt und eine überraschende Entdeckung, die alles ändert...
