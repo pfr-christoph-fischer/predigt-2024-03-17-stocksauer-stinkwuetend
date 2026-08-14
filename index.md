@@ -10,9 +10,9 @@ series: Passionszeit 2024
 summary: "Man hätte es sich ja denken können: All das Gerede über Gott, über Güte und Gnade, über Vergebung und Nachfolge und am Ende ist es doch nur das Gleiche wie überall sonst. Am Ende bist du das Opfer! Ein stinkwütender \"Rant\" über Gott und die Welt und eine überraschende Entdeckung, die alles ändert..."
 source: pfarrplaner
 source_id: "47@planer.pfarr.tools"
-cover: cover.
+cover: stocksauer-stinkwuetend.jpg
 cover_alt: "Titelbild zur Predigt \"Stocksauer. Stinkwütend.\"."
-audio: audio.mp3
+audio: stocksauer-stinkwuetend.mp3
 audio_duration: "15:29"
 legacy_id: 435
 events:
